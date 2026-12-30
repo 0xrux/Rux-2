@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#15131d">
+<title>All-in-One Movie Hub | @0xrux</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="card">
+  <div class="brand"><span class="mark">▶</span> ALL-IN-ONE MOVIE HUB</div>
+  <p class="eyebrow">SPECIAL ACCESS</p>
+  <h1>Your next movie<br><span>is waiting.</span></h1>
+  <p class="intro">Explore movies, TV series, anime and more in one place. Complete the steps below to continue.</p>
+
+  <section class="step">
+    <b class="number">1</b><div class="content">
+      <h2>Share a post link</h2><p>Paste the link to any post from <strong>@0xrux</strong>.</p>
+      <input id="post-link" type="url" placeholder="https://x.com/0xrux/status/..." autocomplete="url">
+      <p id="link-error" class="error" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="step">
+    <b class="number">2</b><div class="content">
+      <h2>Follow @0xrux</h2><p>Open the profile, follow the account, then return here.</p>
+      <a class="follow-button" id="follow-link" href="https://x.com/0xrux" target="_blank" rel="noopener noreferrer">Follow @0xrux ↗</a>
+      <p id="follow-message" class="follow-message" aria-live="polite">After following, come back to this page. Please allow a moment before continuing.</p>
+      <p id="countdown" class="countdown" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="step">
+    <b class="number">3</b><div class="content">
+      <h2>Confirm and unlock</h2>
+      <label class="confirm"><input id="follow-confirm" type="checkbox"> I have followed @0xrux.</label>
+      <button id="unlock-button" disabled>Unlock Movie Hub</button>
+      <p id="status" class="status" aria-live="polite">Complete the steps above to continue.</p>
+    </div>
+  </section>
+
+  <p class="fine-print">Follow confirmation is self-reported and is not independently verified. This page is independent and is not affiliated with or endorsed by X or JtgFlix.</p>
+  <footer>Access page by <strong>@0xrux</strong></footer>
+</main>
+<script src="script.js"></script>
+</body></html>
